@@ -116,14 +116,14 @@
       },
       {
         "name": "LWN.net",
-        "url": "https://lwn.net/headlines/full_text?key=${LWN_KEY}",
+        "url": "https://lwn.net/headlines/newrss",
         "enabled": true,
         "category": "linux-kernel",
         "profile": "tech-news"
       }
     ],
     "reddit": {
-      "enabled": true,
+      "enabled": false,
       "subreddits": [
         {
           "subreddit": "MachineLearning",
