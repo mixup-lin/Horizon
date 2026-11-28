@@ -165,9 +165,9 @@
   "digest": {
     "max_items": null,
     "profile_order": [
+      "ai-dev",
       "tech-news",
-      "tech-blog",
-      "finance-news"
+      "tech-blog"
     ],
     "category_groups": {},
     "default_group": "other",
