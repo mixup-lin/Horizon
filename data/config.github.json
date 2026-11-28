@@ -1,6 +1,6 @@
 {
   "ai": {
-    "provider": "zhipu",
+    "provider": "openai",
     "model": "glm-4-flash-250414",
     "base_url": "https://open.bigmodel.cn/api/paas/v4/chat/completions",
     "api_key_env": "OPENAI_API_KEY",
